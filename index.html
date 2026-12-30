@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>happy 18th birthday</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="decor" aria-hidden="true"></div>
+<h1>happy 18th birthday</h1>
+<p class="hint">tap a box to open it</p>
+<div class="picker">
+  <button class="gift" data-box="one"><span>box one </span></button>
+  <button class="gift dark" data-box="two"><span>box two </span></button>
+</div>
+
+<section id="one" class="box" hidden>
+  <div class="panel banner">
+    <div class="flags" data-text="HAPPY"></div>
+    <div class="flags" data-text="BIRTHDAY"></div>
+    <div class="balloons">🎈🎈🎈</div>
+  </div>
+  <div class="cakewrap"><div class="candles"></div><div class="cake"><b>18</b></div></div>
+  <div class="panel cal"><h2>December</h2><div id="days"></div></div>
+  <div class="panel camera">
+    <div class="top"><i></i><i></i><small>instax mini</small></div>
+    <div class="lens"></div>
+    <button id="pull">pull for your letter </button>
+  </div>
+  <div class="panel flowers">❀ ✿ ❀<div class="puff"></div>✿ ❀ ✿</div>
+</section>
+
+<section id="two" class="box music" hidden>
+  <div class="panel back">
+    <div class="vinyl"><span>happy birthday to you</span></div>
+    <div class="notes">♪ ♫ ♩ ♬ ♪ ♫</div>
+    <div class="stage"><div class="guitar"><i></i></div><strong>18</strong><span class="mic">🎙️</span></div>
+  </div>
+  <div class="panel star">𝄞<br>★</div>
+  <div class="panel hit"><div class="vinyl big"><span>hope your <b>BIRTHDAY</b> is a HIT</span></div></div>
+  <div class="panel star">♫<br>★</div>
+  <figure class="panel friends"><img src="images/friends.jpg" alt="birthday card signed by your friends"><figcaption>your friends love you just as dearly</figcaption></figure>
+</section>
+
+<dialog id="letter">
+  <button id="close">close</button>
+  <p id="page"></p>
+  <nav><button id="prev">back</button><span id="count"></span><button id="next">next</button></nav>
+</dialog>
+<script src="letter.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
